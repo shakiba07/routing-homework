@@ -1,0 +1,20 @@
+name: routing-lab
+
+topology:
+  nodes:
+    hs1:
+      kind: linux
+      image: alpine:latest
+
+    rt1:
+      kind: linux
+      image: alpine:latest
+
+    hs2:
+      kind: linux
+      image: alpine:latest
+
+  links:
+    - endpoints: ["hs1:eth1", "rt1:eth1"]
+    - endpoints: ["rt1:eth2", "hs2:eth1"]
+

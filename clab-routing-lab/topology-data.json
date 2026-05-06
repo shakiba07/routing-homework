@@ -1,0 +1,148 @@
+{
+  "name": "routing-lab",
+  "type": "clab",
+  "clab": {
+    "config": {
+      "prefix": "clab",
+      "mgmt": {
+        "network": "clab",
+        "bridge": "br-8b57053d4fb8",
+        "ipv4-subnet": "172.20.20.0/24",
+        "ipv4-gw": "172.20.20.1",
+        "ipv6-subnet": "3fff:172:20:20::/64",
+        "ipv6-gw": "3fff:172:20:20::1",
+        "external-access": true
+      }
+    }
+  },
+  "ssh-pub-keys": ["ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABgQDIWw4mvpqs9yOr9HCpggR4lC0bctXP8QsVTiB+V8xvNe/xmEF4jpRMn8p/1m+G5T6M3mW2w/63pOpcfAO6B5qpyufx16Urque+bLKL/BcUW17mZw/d2Dhr1wAfyjpcvLpVjgLvXEp5tKaA1KqLKYPzu7UH+k+JOP/C/iGVnL+V8xHmPddIl9rVRuVWBoR6t1V9/gQprBjkSnGBYtTRHV6ZzWeX5B6RQX3GyNH7Wz5JjE+vG+MAmiXWeAsxbUPfhIi76bIgsyIeQpH/VZ2vUd8+VN4r7lSBeeI+BmITt+LU7mkExiBHE5KqAXBotmIZVTJrMKkOya4AAhSMEF2bVJKgI7wJvIDneqkxJVEJsWYtuouslSzZKJLL004Xro0aR+/zSR5f+QI96PZwRtBi1G6IR4YO3H3I3dAi7xyNqMaQtR2ZQXPxZHAmjMbd2DC2O6DfdYPM43wzjw1Eunp9mEOGWbjQik+QJl0aeYBehlUANKT83bEKjb3/6HW1yk9p+QU="],
+  "nodes": {
+    "hs1": {
+      "index": "0",
+      "shortname": "hs1",
+      "longname": "clab-routing-lab-hs1",
+      "fqdn": "hs1.routing-lab.io",
+      "group": "",
+      "labdir": "/home/shakiba/routing-homework/clab-routing-lab/hs1",
+      "kind": "linux",
+      "image": "alpine:latest",
+      "mgmt-net": "",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.20.20.5",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "3fff:172:20:20::5",
+      "mgmt-ipv6-prefix-length": 64,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-8b57053d4fb8",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/home/shakiba/routing-homework/clab-routing-lab/hs1",
+        "clab-node-longname": "clab-routing-lab-hs1",
+        "clab-node-name": "hs1",
+        "clab-node-type": "",
+        "clab-owner": "shakiba",
+        "clab-topo-file": "/home/shakiba/routing-homework/topology.clab.yml",
+        "containerlab": "routing-lab"
+      },
+      "port-bindings": [
+      ]
+    },
+    "hs2": {
+      "index": "1",
+      "shortname": "hs2",
+      "longname": "clab-routing-lab-hs2",
+      "fqdn": "hs2.routing-lab.io",
+      "group": "",
+      "labdir": "/home/shakiba/routing-homework/clab-routing-lab/hs2",
+      "kind": "linux",
+      "image": "alpine:latest",
+      "mgmt-net": "",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.20.20.6",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "3fff:172:20:20::6",
+      "mgmt-ipv6-prefix-length": 64,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-8b57053d4fb8",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/home/shakiba/routing-homework/clab-routing-lab/hs2",
+        "clab-node-longname": "clab-routing-lab-hs2",
+        "clab-node-name": "hs2",
+        "clab-node-type": "",
+        "clab-owner": "shakiba",
+        "clab-topo-file": "/home/shakiba/routing-homework/topology.clab.yml",
+        "containerlab": "routing-lab"
+      },
+      "port-bindings": [
+      ]
+    },
+    "rt1": {
+      "index": "2",
+      "shortname": "rt1",
+      "longname": "clab-routing-lab-rt1",
+      "fqdn": "rt1.routing-lab.io",
+      "group": "",
+      "labdir": "/home/shakiba/routing-homework/clab-routing-lab/rt1",
+      "kind": "linux",
+      "image": "alpine:latest",
+      "mgmt-net": "",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.20.20.4",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "3fff:172:20:20::4",
+      "mgmt-ipv6-prefix-length": 64,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-8b57053d4fb8",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/home/shakiba/routing-homework/clab-routing-lab/rt1",
+        "clab-node-longname": "clab-routing-lab-rt1",
+        "clab-node-name": "rt1",
+        "clab-node-type": "",
+        "clab-owner": "shakiba",
+        "clab-topo-file": "/home/shakiba/routing-homework/topology.clab.yml",
+        "containerlab": "routing-lab"
+      },
+      "port-bindings": [
+      ]
+    }
+  },
+  "links": [
+    {
+      "endpoints": {
+        "a": {
+          "node": "hs1",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:be:0d:9b",
+          "peer": "z"
+        },
+        "z": {
+          "node": "rt1",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:63:85:7d",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "rt1",
+          "interface": "eth2",
+          "mac": "aa:c1:ab:2d:a7:b4",
+          "peer": "z"
+        },
+        "z": {
+          "node": "hs2",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:47:2b:94",
+          "peer": "a"
+        }
+      }
+    }
+  ]
+}
